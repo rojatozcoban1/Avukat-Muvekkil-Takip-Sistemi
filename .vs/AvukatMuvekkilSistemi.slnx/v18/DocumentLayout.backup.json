@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rojatozcoban\\source\\repos\\AvukatMuvekkilSistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED7D6DC3-5085-5DF2-9D19-058CFE08F5ED}|AvukatMuvekkilSistemi\\AvukatMuvekkilSistemi.csproj|c:\\users\\rojatozcoban\\source\\repos\\avukatmuvekkilsistemi\\avukatmuvekkilsistemi\\hakkindaformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED7D6DC3-5085-5DF2-9D19-058CFE08F5ED}|AvukatMuvekkilSistemi\\AvukatMuvekkilSistemi.csproj|solutionrelative:avukatmuvekkilsistemi\\hakkindaformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED7D6DC3-5085-5DF2-9D19-058CFE08F5ED}|AvukatMuvekkilSistemi\\AvukatMuvekkilSistemi.csproj|c:\\users\\rojatozcoban\\source\\repos\\avukatmuvekkilsistemi\\avukatmuvekkilsistemi\\hesapsilformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED7D6DC3-5085-5DF2-9D19-058CFE08F5ED}|AvukatMuvekkilSistemi\\AvukatMuvekkilSistemi.csproj|solutionrelative:avukatmuvekkilsistemi\\hesapsilformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HakkindaFormu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rojatozcoban\\source\\repos\\AvukatMuvekkilSistemi\\AvukatMuvekkilSistemi\\HakkindaFormu.cs",
+              "RelativeDocumentMoniker": "AvukatMuvekkilSistemi\\HakkindaFormu.cs",
+              "ToolTip": "C:\\Users\\rojatozcoban\\source\\repos\\AvukatMuvekkilSistemi\\AvukatMuvekkilSistemi\\HakkindaFormu.cs [Design]",
+              "RelativeToolTip": "AvukatMuvekkilSistemi\\HakkindaFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:16:37.892Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HesapSilFormu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rojatozcoban\\source\\repos\\AvukatMuvekkilSistemi\\AvukatMuvekkilSistemi\\HesapSilFormu.cs",
+              "RelativeDocumentMoniker": "AvukatMuvekkilSistemi\\HesapSilFormu.cs",
+              "ToolTip": "C:\\Users\\rojatozcoban\\source\\repos\\AvukatMuvekkilSistemi\\AvukatMuvekkilSistemi\\HesapSilFormu.cs [Design]",
+              "RelativeToolTip": "AvukatMuvekkilSistemi\\HesapSilFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:14:00.844Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

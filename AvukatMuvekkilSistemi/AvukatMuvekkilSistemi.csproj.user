@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AnaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Giris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="HakkindaFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="HesapSilFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="KayitOlFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="KullaniciAdiDegistirFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MuvekkilGuncelleFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MuvekkilKayitFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MuvekkilListeleFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MuvekkilSilFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SifreDegistirFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
